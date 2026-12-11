@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use or discuss Techne, please cite the Web3D 2026 paper."
+title: "Techne: a deterministic craft layer for Model Context Protocol servers"
+authors:
+  - family-names: Hoffman
+    given-names: Alexander H.
+preferred-citation:
+  type: conference-paper
+  title: "Techne: A Deterministic Craft Layer for Model Context Protocol Servers, Grounded in LLM-Authored X3D"
+  authors:
+    - family-names: Hoffman
+      given-names: Alexander H.
+  conference:
+    name: "Web3D '26: The 31st International ACM Conference on 3D Web Technology"
+  year: 2026
+  month: 10
+  doi: "10.1145/3822516.3834883"
